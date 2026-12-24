@@ -1,0 +1,6 @@
+build*/
+*.dtb
+*.elf
+*.bin
+.vscode/
+*.code-workspace
