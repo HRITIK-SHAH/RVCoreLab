@@ -2,7 +2,7 @@
 
 RVCoreLab is a C-based, single-hart RISC-V emulator intended for systems-programming study and experimentation. Its implementation brings the processor, privileged architecture, memory-protection mechanisms, and a small example SoC into one readable codebase. The project prioritizes clarity over execution speed.
 
-**Maintainer:** Hritik
+
 
 The emulator can load a raw firmware image and an optional device-tree blob into its example platform. Linux boot configurations are supplied as device-tree sources; booting Linux additionally requires compatible firmware and kernel images built separately.
 
